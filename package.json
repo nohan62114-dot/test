@@ -1,0 +1,33 @@
+{
+  "name": "cashgen",
+  "version": "1.0.0",
+  "description": "CASHGEN - plateforme de missions et de points virtuels",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "build": "vite build",
+    "postinstall": "vite build",
+    "dev:server": "node --watch server/index.js",
+    "dev:client": "vite"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.46.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "nodemailer": "^10.6.8",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.18.8",
+    "vite": "^6.0.7",
+    "zod": "^4.6.7"
+  }
+}
